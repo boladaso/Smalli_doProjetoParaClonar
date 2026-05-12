@@ -1,0 +1,1 @@
+Smalli para analisar 
